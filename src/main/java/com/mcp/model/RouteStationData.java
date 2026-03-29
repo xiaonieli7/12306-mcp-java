@@ -13,6 +13,8 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class RouteStationData {
     /**
+     * 
+     * 
      * 到达时间
      */
     private String arriveTime;
