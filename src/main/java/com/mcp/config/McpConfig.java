@@ -21,7 +21,7 @@ public class McpConfig {
             RouteService routeService,
             InterlineService interlineService) {
         
-        // 使用MethodToolCallbackProvider来注册@Tool方法
+        // 使用MethodToolCallbackProvider来注册@Tool法子
         return MethodToolCallbackProvider.builder()
                 .toolObjects(dateService, stationService, ticketService, routeService, interlineService)
                 .build();
